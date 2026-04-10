@@ -1,0 +1,4 @@
+export const RATE_LIMIT = {
+ WINDOW: 60000,
+ MAX_REQUESTS: 100
+}
